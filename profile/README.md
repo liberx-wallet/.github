@@ -5,21 +5,19 @@
   </picture>
 </p>
 
-<h3 align="center">Sua liberdade financeira começa aqui.</h3>
+<h3 align="center">Your financial freedom starts here.</h3>
 
 <br>
 
-A LiberX é uma carteira digital não custodial: as chaves ficam com você, e só você movimenta o seu dinheiro.
+LiberX is a non-custodial digital wallet: you hold the keys, and only you can move your money.
 
-Nesta organização fica o código do aplicativo, do servidor e do site da LiberX.
+## What the wallet does
 
-## O que a carteira faz
+- **Balances** for your assets, read straight from the network.
+- **Send and receive** crypto.
+- **Swap** one asset for another without leaving the wallet.
+- **History** of your transactions.
 
-- **Saldos** dos seus ativos, lidos direto da rede.
-- **Envio e recebimento** de cripto.
-- **Troca** de um ativo por outro sem sair da carteira.
-- **Histórico** das suas operações.
+## Status
 
-## Situação
-
-Produto em desenvolvimento. Os repositórios são privados por enquanto.
+In development.
