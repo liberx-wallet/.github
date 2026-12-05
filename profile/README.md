@@ -17,7 +17,3 @@ LiberX is a non-custodial digital wallet: you hold the keys, and only you can mo
 - **Send and receive** crypto.
 - **Swap** one asset for another without leaving the wallet.
 - **History** of your transactions.
-
-## Status
-
-In development.
